@@ -8,3 +8,4 @@ Adding this line for confirmation of file processing.
 changes to track and merge feature1 branch content to main.
 Making the changes to create conflict main branch
 adding one more line here to introduce conflict 2main branch
+Inserting conflict in feature1 file
