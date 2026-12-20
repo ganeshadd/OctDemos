@@ -18,6 +18,12 @@ Age=14
 percentage=99.99
 is_passed =True
 
+Name = "Sai Krishna"
+Rank =2
+Age = 16
+percentage=99.33
+is_passed=True
+
 #print("Welcome to the session ",Name,"Your Rank is  :", Rank)
 
 #print(type(Name))
